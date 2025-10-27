@@ -4,258 +4,252 @@
     <title>Helpy</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
   </head>
   <body>
-
-
-    <nav>
-      <a href="/">Home</a>
-      <a href="/page2.html" aria-current="page">Helpy</a>
-      <a href="/page3.html">Helpy Info</a>
-      <a href="/page4.html">Support</a>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <a class="navbar-brand" href="/">Helping Hands</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="/">Home</a>
+          </li>
+          <li class="nav-item active">
+            <a class="nav-link" href="/page2.html">Helpy <span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/page3.html">Helpy Info</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/page4.html">Support</a>
+          </li>
+        </ul>
+      </div>
     </nav>
 
-
     <main>
-
       <h1>Hi there,</h1>
-      <h2>  I am your AI networking assistant, HELPY! </h2>
-      <h3> Lets start with some questions, so we can get to know eachother better. </h3>
-
-
-      <br>
-      <br>
-
-      <label> Enter your full name: </label>
-      <input type="text" id="mySport" placeholder="Enter your sport here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult1"> Your name will be here: </p>
-
-      <br />
-
-
-      <label> What is your gender identity </label>
-      <input type="text" id="mygender" placeholder="Enter your gender here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult2"></p>
-
-
-      <label> What is your preferred language? Enter here: </label>
-      <input type="text" id="myLan" placeholder="Enter your language here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult3"> Your language will be here: </p>
-
-      <br />
-
-      <br />
-
-      <label> What is your current living situation? This is optional, but if you would like to share note that this information will not be shared anywhere. </label>
-      <input type="text" id="myLivcon" placeholder="Enter your situation here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult4"> Your wrote:</p>
-
-      <br />
-
-
-      <label> Enter your age: </label>
-      <input type="text" id="myAge" placeholder="Enter your age here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult5"> Your age will be here: </p>
-
-      <br />
-
-      <label> Enter your race/ethnicity </label>
-      <input type="text" id="myRace" placeholder="Enter your race here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult6"> Your answer will be here: </p>
-
-      <br />
-
-      <label> Do you have health insurance that covers mental healthcare? If so, tell me your insurance provider. If not, state N/A below  </label>
-      <input type="text" id="myIns" placeholder="Enter your insurance provider here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult7"> Your insurance will be here: </p>
-
-      <br />
-
-
-      <label> What mental health concern(s) are you currently experiencing? </label>
-      <input type="text" id="myhealth" placeholder="Enter your concerns here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult8"> Your concern(s) will be here: </p>
-
-      <br />
-
-
-      <label> How severe are your current symptoms? </label>
-      <input type="text" id="mySymptoms" placeholder="Enter your sysptoms here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult9"> Your symptoms will be here: </p>
-
-      <br />
-
-      <label> How long have you been experiencing theses concerns? </label>
-      <!--<input type="text" id="myConcerns" placeholder="Enter your concerns here"> -->
-
-
-      <select id="timeline">
-        <option value="">--Please choose an option--</option>
-        <option value="2+ years"> 2+ years </option>
-        <option value="2-1 years"> 2-1 years </option>
-        <option value="1-6 months"> 1-6 months  </option>
-        <option value="6-1 month"> 6-1month </option>
-        <option value="Less than 1 month"> Less than 1 month</option>
-      </select>
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult10"> Your name will be here: </p>
-
-      <br />
-
-
-      <label> What type of mental health serivces are you look for? </label>
-
-      <br>
-
-      <select id="services-select">
-        <option value="">--Please choose an option--</option>
-        <option value="Outpatient treatment">Outpatient treatment</option>
-        <option value="Prescription Medications">Prescription Medications</option>
-        <option value="Counseling/psychotherapy">Counseling/psychotherapy</option>
-        <option value="Medication management">Medication management</option>
-        <option value="Other Resources">Other Resources</option>
-
-      </select>
-
-      <button onclick="showSelection()"> Get Results </button>
-      <p id="output"> I see, you are look for </p>
-
-
-      <br />
-
-
-
-      <label> What are your preferences for in-person or virtual (telehealth) services </label>
-      <input type="text" id="myPre" placeholder="Enter your preference here" >
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult10"> Your name will be here: </p>
-
-      <br />
-
-
-      <label> Do you have a preference for the provider's gender, race/ethnicity, language, or specialty? </label>
-      <input type="text" id="myPre2" placeholder="Enter your preference here" >
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult11"> Your name will be here: </p>
-
-      <br />
-
-
-
-      <label> What times you are currently avabilable for appontments? Enter here: </label>
-      <input type="text" id="mySport" placeholder="Enter here" >
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult12"> Your name will be here: </p>
-
-      <br />
-
-      <label> Have you faced any diffculties accessing mental health services in the past? </label>
-      <input type="text" id="mySport" placeholder="Enter here" >
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult13"> Your name will be here: </p>
-
-      <br />
-
-
-      <label> What are the biggest challenges/barriers for you when trying to gain care? </label>
-      <input type="text" id="mySport" placeholder="Enter here" >
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult14"> Your name will be here: </p>
-
-      <br />
-      <label> May we contact you to follow up or schedule services? </label>
-      <input type="text" id="mySport" placeholder="Enter your answer here" >
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult15"> Your name will be here: </p>
-
-      <br />
-      <label> What is your preferred method of communication? </label>
-      <input type="text" id="mySport" placeholder="Enter your preferrence here" >
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult16"> Your name will be here: </p>
-
-      <br />
-
-      <label> Do you consent to us storing your information securely? </label>
-      <input type="text" id="mySport" placeholder="Enter your chocie here">
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult17"> Your name will be here: </p>
-
-      <br />
-      <label> Is there anything else that you would like to add? </label>
-      <input type="text" id="mySport" placeholder="Enter here" >
-
-      <br>
-
-      <button onclick="displayResult()"> Get Results </button>
-      <p id="myResult18"> Your additional info will be here: </p>
-
-      <br />
+      <h2>I am your AI networking assistant, HELPY!</h2>
+      <h3>Let's start with some questions so we can get to know each other better.</h3>
+
+      <div class="form-container">
+        <form id="helpyForm">
+        <!-- Full Name -->
+        <div class="form-group">
+          <label for="InputName">Name</label>
+          <input type="text" class="form-control" id="InputName" placeholder="Enter your first and last name">
+          <small class="form-text text-muted">Please put your first and last name.</small>
+        </div>
+
+        <!-- Gender -->
+        <div class="form-group">
+          <label for="InputGender">Gender Identity</label>
+          <input type="text" class="form-control" id="InputGender" placeholder="Enter your gender identity">
+        </div>
+
+        <!-- Language -->
+        <div class="form-group">
+          <label for="InputLanguage">Preferred Language</label>
+          <input type="text" class="form-control" id="InputLanguage" placeholder="Enter your preferred language">
+        </div>
+
+        <!-- Living situation -->
+        <div class="form-group">
+          <label for="InputLiving">Current Living Situation (optional)</label>
+          <input type="text" class="form-control" id="InputLiving" placeholder="Enter your current living situation">
+        </div>
+
+        <!-- Age -->
+        <div class="form-group">
+          <label for="InputAge">Age</label>
+          <input type="number" class="form-control" id="InputAge" placeholder="Enter your age">
+        </div>
+
+        <!-- Race -->
+        <div class="form-group">
+          <label for="InputRace">Race/Ethnicity</label>
+          <input type="text" class="form-control" id="InputRace" placeholder="Enter your race/ethnicity">
+        </div>
+
+        <!-- Insurance -->
+        <div class="form-group">
+          <label for="InputInsurance">Health Insurance</label>
+          <input type="text" class="form-control" id="InputInsurance" placeholder="Enter your insurance provider">
+          <small class="form-text text-muted">Do you have health insurance that covers mental healthcare?</small>
+        </div>
+
+        <!-- Concerns -->
+        <div class="form-group">
+          <label for="InputConcerns">Mental Health Concerns</label>
+          <textarea class="form-control" id="InputConcerns" rows="3" placeholder="Enter your current mental health concerns"></textarea>
+          <small class="form-text text-muted">What mental health concern(s) are you currently experiencing?</small>
+        </div>
+
+        <!-- Severity -->
+        <div class="form-group">
+          <label for="InputSeverity">Symptom Severity</label>
+          <select class="form-control" id="InputSeverity">
+            <option value="">--Please choose an option--</option>
+            <option value="Mild">Mild</option>
+            <option value="Moderate">Moderate</option>
+            <option value="Severe">Severe</option>
+            <option value="Crisis">Crisis</option>
+          </select>
+          <small class="form-text text-muted">How severe are your current symptoms?</small>
+        </div>
+
+        <!-- Timeline -->
+        <div class="form-group">
+          <label for="InputTimeline">Duration of Concerns</label>
+          <select class="form-control" id="InputTimeline">
+            <option value="">--Please choose an option--</option>
+            <option value="2+ years">2+ years</option>
+            <option value="2-1 years">2-1 years</option>
+            <option value="1-6 months">1-6 months</option>
+            <option value="6-1 month">6-1 month</option>
+            <option value="Less than 1 month">Less than 1 month</option>
+          </select>
+          <small class="form-text text-muted">How long have you been experiencing these concerns?</small>
+        </div>
+
+        <!-- Services -->
+        <div class="form-group">
+          <label for="InputServices">Type of Services</label>
+          <select class="form-control" id="InputServices">
+            <option value="">--Please choose an option--</option>
+            <option value="Outpatient treatment">Outpatient treatment</option>
+            <option value="Prescription Medications">Prescription Medications</option>
+            <option value="Counseling/psychotherapy">Counseling/psychotherapy</option>
+            <option value="Medication management">Medication management</option>
+            <option value="Other Resources">Other Resources</option>
+          </select>
+          <small class="form-text text-muted">What type of mental health services are you looking for?</small>
+        </div>
+
+        <!-- Preferences -->
+        <div class="form-group">
+          <label for="InputPreference">Service Delivery Preference</label>
+          <select class="form-control" id="InputPreference">
+            <option value="">--Please choose an option--</option>
+            <option value="In-person only">In-person only</option>
+            <option value="Virtual/Telehealth only">Virtual/Telehealth only</option>
+            <option value="Either in-person or virtual">Either in-person or virtual</option>
+          </select>
+          <small class="form-text text-muted">What are your preferences for in-person or virtual (telehealth) services?</small>
+        </div>
+
+        <!-- Provider preference -->
+        <div class="form-group">
+          <label for="InputProvider">Provider Preferences</label>
+          <textarea class="form-control" id="InputProvider" rows="2" placeholder="Enter any provider preferences"></textarea>
+          <small class="form-text text-muted">Do you have a preference for your provider's gender, race/ethnicity, language, or specialty?</small>
+        </div>
+
+        <!-- Availability -->
+        <div class="form-group">
+          <label for="InputAvailability">Availability</label>
+          <input type="text" class="form-control" id="InputAvailability" placeholder="Enter your availability">
+          <small class="form-text text-muted">What times are you available for appointments?</small>
+        </div>
+
+        <!-- Barriers -->
+        <div class="form-group">
+          <label for="InputBarriers">Barriers to Care</label>
+          <textarea class="form-control" id="InputBarriers" rows="3" placeholder="Enter any challenges or barriers"></textarea>
+          <small class="form-text text-muted">What are the biggest challenges/barriers when trying to access care?</small>
+        </div>
+
+        <!-- Contact permission -->
+        <div class="form-group">
+          <label for="InputContact">Contact Permission</label>
+          <select class="form-control" id="InputContact">
+            <option value="">--Please choose an option--</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+          <small class="form-text text-muted">May we contact you to follow up or schedule services?</small>
+        </div>
+
+        <!-- Communication method -->
+        <div class="form-group">
+          <label for="InputComm">Preferred Communication Method</label>
+          <select class="form-control" id="InputComm">
+            <option value="">--Please choose an option--</option>
+            <option value="Phone">Phone</option>
+            <option value="Email">Email</option>
+            <option value="Text/SMS">Text/SMS</option>
+            <option value="In-person">In-person</option>
+          </select>
+        </div>
+
+        <!-- Consent -->
+        <div class="form-group form-check">
+          <input type="checkbox" class="form-check-input" id="InputConsent" required>
+          <label class="form-check-label" for="InputConsent">
+            I consent to storing my information securely
+          </label>
+        </div>
+
+        <!-- Extra info -->
+        <div class="form-group">
+          <label for="InputExtra">Additional Information</label>
+          <textarea class="form-control" id="InputExtra" rows="3" placeholder="Is there anything else you'd like to add?"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Submit</button>
+      </form>
+      </div>
+
+      <div id="formResults" style="display:none;">
+        <h3>Your Submitted Information:</h3>
+        <div class="alert alert-success" role="alert" id="resultsContent"></div>
+      </div>
     </main>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+    <script>
+      document.getElementById('helpyForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const formData = {
+          name: document.getElementById('InputName').value,
+          gender: document.getElementById('InputGender').value,
+          language: document.getElementById('InputLanguage').value,
+          living: document.getElementById('InputLiving').value,
+          age: document.getElementById('InputAge').value,
+          race: document.getElementById('InputRace').value,
+          insurance: document.getElementById('InputInsurance').value,
+          concerns: document.getElementById('InputConcerns').value,
+          severity: document.getElementById('InputSeverity').value,
+          timeline: document.getElementById('InputTimeline').value,
+          services: document.getElementById('InputServices').value,
+          preference: document.getElementById('InputPreference').value,
+          provider: document.getElementById('InputProvider').value,
+          availability: document.getElementById('InputAvailability').value,
+          barriers: document.getElementById('InputBarriers').value,
+          contact: document.getElementById('InputContact').value,
+          comm: document.getElementById('InputComm').value,
+          consent: document.getElementById('InputConsent').checked,
+          extra: document.getElementById('InputExtra').value
+        };
+
+        let resultsHTML = '<strong>Form submitted successfully!</strong><br><br>';
+        for (const [key, value] of Object.entries(formData)) {
+          if (value) {
+            resultsHTML += `<strong>${key.charAt(0).toUpperCase() + key.slice(1)}:</strong> ${value}<br>`;
+          }
+        }
+
+        document.getElementById('resultsContent').innerHTML = resultsHTML;
+        document.getElementById('formResults').style.display = 'block';
+        document.getElementById('formResults').scrollIntoView({ behavior: 'smooth' });
+      });
+    </script>
   </body>
 </html>
